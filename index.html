@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mansionairre By The Roof</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{background:#080808;color:#fff}
+nav{
+position:fixed;top:15px;left:50%;transform:translateX(-50%);
+width:92%;padding:15px 25px;
+display:flex;justify-content:space-between;align-items:center;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+border-radius:50px;z-index:999;
+}
+.logo{font-size:28px;font-weight:800;color:#E6C068}
+nav a{color:#fff;text-decoration:none;margin-left:20px}
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.85)),
+url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070');
+background-size:cover;
+background-position:center;
+padding:20px;
+}
+.hero h1{
+font-size:5rem;
+color:#E6C068;
+text-shadow:0 0 25px rgba(230,192,104,.5);
+}
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:14px 30px;
+border-radius:50px;
+background:linear-gradient(135deg,#E6C068,#6A11CB);
+color:#fff;
+text-decoration:none;
+font-weight:700;
+}
+section{padding:80px 8%}
+.title{text-align:center;font-size:2.3rem;color:#E6C068;margin-bottom:40px}
+.gallery,.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+.card{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(15px);
+padding:25px;
+border-radius:25px;
+border:1px solid rgba(255,255,255,.08);
+}
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+margin-bottom:15px;
+}
+.card h3{color:#E6C068;margin-bottom:15px}
+.card p{
+display:flex;
+justify-content:space-between;
+padding:8px 0;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+.contact{
+background:rgba(255,255,255,.05);
+padding:30px;
+border-radius:25px;
+text-align:center;
+}
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+width:70px;
+height:70px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+color:white;
+text-decoration:none;
+}
+footer{
+padding:30px;
+text-align:center;
+background:#050505;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">MANSIONAIRRE</div>
+<div>
+<a href="#menu">Menu</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<div>
+<h1>MANSIONAIRRE</h1>
+<p>Luxury Rooftop Dining • Cocktails • Nightlife</p>
+<a href="#menu" class="btn">Explore Menu</a>
+</div>
+</section>
+
+<section>
+<h2 class="title">Experience Mansionairre</h2>
+
+<div class="gallery">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070">
+<h3>Luxury Rooftop</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=2070">
+<h3>Signature Pizza</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=2070">
+<h3>Craft Cocktails</h3>
+</div>
+
+</div>
+</section>
+
+<section id="menu">
+
+<h2 class="title">Menu Highlights</h2>
+
+<div class="menu">
+
+<div class="card">
+<h3>🍕 Pizza</h3>
+<p><span>Margherita</span><span>₹399</span></p>
+<p><span>Farmhouse</span><span>₹499</span></p>
+<p><span>Veg Supreme</span><span>₹549</span></p>
+<p><span>Cheese Burst</span><span>₹599</span></p>
+</div>
+
+<div class="card">
+<h3>🍝 Pasta</h3>
+<p><span>Alfredo Pasta</span><span>₹449</span></p>
+<p><span>Pink Sauce Pasta</span><span>₹499</span></p>
+<p><span>Arrabbiata Pasta</span><span>₹449</span></p>
+<p><span>Italian Pasta</span><span>₹599</span></p>
+</div>
+
+<div class="card">
+<h3>🍹 Mocktails</h3>
+<p><span>Virgin Mojito</span><span>₹249</span></p>
+<p><span>Blue Lagoon</span><span>₹299</span></p>
+<p><span>Fruit Punch</span><span>₹299</span></p>
+<p><span>Green Apple Cooler</span><span>₹349</span></p>
+</div>
+
+<div class="card">
+<h3>🍸 Cocktails</h3>
+<p><span>Mojito</span><span>₹399</span></p>
+<p><span>Margarita</span><span>₹549</span></p>
+<p><span>Cosmopolitan</span><span>₹549</span></p>
+<p><span>Whiskey Sour</span><span>₹649</span></p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Visit Us</h2>
+
+<div class="contact">
+
+<h3>Mansionairre By The Roof</h3>
+
+<p>
+14th Floor, Centrum Business Square,<br>
+Road No.16, Wagle Industrial Estate,<br>
+Thane West, Maharashtra 400604
+</p>
+
+<br>
+
+<p>📞 +91 90690 45555</p>
+
+<br>
+
+<a class="btn"
+href="https://www.google.com/maps/search/?api=1&query=Centrum+Business+Square+Thane+West"
+target="_blank">
+📍 Get Directions
+</a>
+
+</div>
+
+</section>
+
+<footer>
+<h3 style="color:#E6C068;">MANSIONAIRRE BY THE ROOF</h3>
+<p>Luxury Rooftop Dining Experience</p>
+</footer>
+
+<a href="https://wa.me/919069045555" class="whatsapp" target="_blank">💬</a>
+
+</body>
+</html>
